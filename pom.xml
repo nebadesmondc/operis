@@ -18,6 +18,7 @@
     </parent>
 
     <modules>
+        <module>operis-project</module>
     </modules>
 
     <properties>
